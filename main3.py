@@ -1,0 +1,12 @@
+l=[1,2,3,4,5]
+ll=['a','b','c','d','e']
+res=list(zip(l,ll))
+print(res)
+i=[1,3,5,7,9]
+ii=[0,2,4,6,8,]
+ress=list(zip(i,ii[::-1]))
+print(ress)
+li=['a','b','c','d']
+lii=[1,2,3,4]
+resss=dict(zip(li,lii))
+print(resss)
